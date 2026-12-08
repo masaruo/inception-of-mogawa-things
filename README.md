@@ -1,0 +1,1 @@
+this repository is for 42Tokyo's Inception of Things - creating ArgoCD.
